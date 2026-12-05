@@ -18,9 +18,9 @@ export const linkGroups: LinkGroup[] = [
     title: '友链',
     links: [
       {
-        link: 'https://blog.moeworld.tech/',
+        link: 'https://www.moeworld.top',
         title: '晓空blog – 空域',
-        img: 'https://blog.moeworld.tech/wp-content/uploads/2019/07/10_avatar_big_waifu2x_art_noise1_scale_tta_1.png',
+        img: 'https://www.moeworld.top/wp-content/uploads/2019/07/10_avatar_big_waifu2x_art_noise1_scale_tta_1.png',
         desc: '探索更大的世界',
       },
       {
