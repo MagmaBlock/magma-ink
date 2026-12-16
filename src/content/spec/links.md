@@ -57,3 +57,4 @@ Tip: 长时间无法打开、多次复查已不符合要求的网站会被移动
 - [AULyPcのBlog](https://blog.aulypc0x0.online/) 2025 年 4 月 21 日测试 SSL 证书过期
 - [划水](https://www.hsuii.com/) 2025 年 4 月 21 日测试无法连接
 - [Sumo](https://letianpai.osfs.top/) 2025 年 4 月 21 日测试返回 HTTP 502
+- [LYEy_isine](https://caiyifeng.top/) 2026 年 12 月 17 日测试 DNS 解析不存在

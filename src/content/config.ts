@@ -1,4 +1,9 @@
-import { defineCollection, z } from 'astro:content'
+import {
+  type BaseSchema,
+  type CollectionConfig,
+  defineCollection,
+  z,
+} from 'astro:content'
 
 const postsCollection = defineCollection({
   schema: z.object({
@@ -19,6 +24,6 @@ const postsCollection = defineCollection({
     nextSlug: z.string().default(''),
   }),
 })
-export const collections = {
+export const collections: { posts: CollectionConfig<BaseSchema> } = {
   posts: postsCollection,
 }
