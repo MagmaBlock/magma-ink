@@ -156,12 +156,6 @@ export const linkGroups: LinkGroup[] = [
         link: 'https://www.imxizhen.cn/',
       },
       {
-        title: 'LYEy_isine',
-        desc: '花海无一日，少年踏自来',
-        link: 'https://caiyifeng.top/',
-        img: 'https://caiyifeng.top/avatar.webp',
-      },
-      {
         title: '少年工作室',
         desc: '彼方尚有荣光在.',
         link: 'https://www.snkj.xyz',
