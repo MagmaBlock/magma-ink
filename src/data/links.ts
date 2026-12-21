@@ -120,12 +120,6 @@ export const linkGroups: LinkGroup[] = [
         img: 'https://pinpe.top/head.jpg',
       },
       {
-        title: 'Lynn的小站',
-        desc: '林中抚琴曲委婉，群山听懂我悲欢',
-        link: 'https://blog.lynn6.cn/',
-        img: 'https://blog-dogecdn.lynn6.cn/pic/fb2c42d74892b1e208c0be7af2be20b31627004540489.jpeg',
-      },
-      {
         title: 'Peter267',
         desc: '无限进步！',
         link: 'https://blog.peter267.com',
