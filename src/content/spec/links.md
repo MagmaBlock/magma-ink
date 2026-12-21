@@ -58,3 +58,4 @@ Tip: 长时间无法打开、多次复查已不符合要求的网站会被移动
 - [划水](https://www.hsuii.com/) 2025 年 4 月 21 日测试无法连接
 - [Sumo](https://letianpai.osfs.top/) 2025 年 4 月 21 日测试返回 HTTP 502
 - [LYEy_isine](https://caiyifeng.top/) 2026 年 12 月 17 日测试 DNS 解析不存在
+- [Lynn的小站](https://blog.lynn6.cn/) 2026 年 12 月 21 日测试上海/阿里云边缘 HTTPS 证书过期（CN=lynn6.cn，2026-12-06 到期）
